@@ -1,0 +1,25 @@
+# Conda environment template for iGEM RNA-seq Analysis
+# Rename this file to environment.yml and customize as needed
+# 
+# To create the environment:
+#   conda env create -f environment.yml
+#   conda activate iGEM_rnaseq
+
+name: iGEM_rnaseq
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.9
+  - jupyterlab
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - scikit-learn=0.20.3  # Important: versions > 0.20.3 cause ICA errors
+  - pip
+  - pip:
+    - pymodulon  # iModulon analysis package
+
